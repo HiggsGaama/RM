@@ -1,0 +1,13 @@
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+include:
+  - "*.md"
+
+title: "Cloud Platform & Applied AI Architect Accelerator"
+description: "84-Day Hands-On Mastery Curriculum for Principal Cloud & AI Architects"
